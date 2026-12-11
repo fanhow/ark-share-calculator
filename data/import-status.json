@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "status": "unchanged_source",
-  "checkedAt": "2026-12-10T02:28:29.261Z",
-  "lastSuccessfulImportAt": "2026-12-08T23:10:09.373Z",
-  "sourceURL": "https://fanhow.github.io/ark-agent/data/briefs/2026-12-08.json",
-  "date": "2026-12-08"
+  "status": "success",
+  "checkedAt": "2026-12-11T05:22:41.340Z",
+  "lastSuccessfulImportAt": "2026-12-11T05:22:41.340Z",
+  "sourceURL": "https://fanhow.github.io/ark-agent/data/briefs/2026-12-10.json",
+  "date": "2026-12-10"
 }
