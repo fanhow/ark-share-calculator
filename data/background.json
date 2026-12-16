@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "importedAt": "2026-12-16T05:36:58.065Z",
+  "importedAt": "2026-12-16T20:49:20.143Z",
   "sourceURL": "https://fanhow.github.io/ark-agent/data/briefs/2026-12-16.json",
   "brief": {
     "date": "2026-12-16",
-    "generatedAt": "2026-12-16T01:04:42+08:00",
-    "headline": "2026 年底全球主要市場震盪持續，多重指標顯示資金流動與估值面仍存壓力",
+    "generatedAt": "2026-12-16T18:19:57+08:00",
+    "headline": "2026年12月中旬全球與台股市場觀察與潛在風險評估",
     "note": "真實來源擷取完成，但總經覆蓋尚未齊全。所有金額與漲跌僅代表標示日期，利率用中性色。",
     "market": [
       {
@@ -17,7 +17,7 @@
         "asOf": "2026-12-15",
         "previousAsOf": null,
         "source": "https://www.twse.com.tw/rwd/zh/afterTrading/FMTQIK?date=20261216&response=json",
-        "fetchedAt": "2026-12-16T01:04:42+08:00",
+        "fetchedAt": "2026-12-16T18:19:57+08:00",
         "note": "前次可取得的已收盤資料；非即時行情",
         "status": "",
         "market": "TW"
@@ -31,7 +31,7 @@
         "asOf": "2026-12-15",
         "previousAsOf": null,
         "source": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?stockNo=2330&date=20261216&response=json",
-        "fetchedAt": "2026-12-16T01:04:42+08:00",
+        "fetchedAt": "2026-12-16T18:19:57+08:00",
         "note": "前次可取得的已收盤資料；非即時行情",
         "status": "",
         "market": "TW"
@@ -45,7 +45,7 @@
         "asOf": "2026-12-14",
         "previousAsOf": null,
         "source": "https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?interval=1d&range=1mo",
-        "fetchedAt": "2026-12-16T01:04:41+08:00",
+        "fetchedAt": "2026-12-16T18:19:56+08:00",
         "note": "Yahoo Finance 已收盤日 K；日期為美東交易日。資料延遲可能存在。",
         "status": "",
         "market": "US"
@@ -59,21 +59,21 @@
         "asOf": "2026-12-14",
         "previousAsOf": null,
         "source": "https://query1.finance.yahoo.com/v8/finance/chart/%5EIXIC?interval=1d&range=1mo",
-        "fetchedAt": "2026-12-16T01:04:41+08:00",
+        "fetchedAt": "2026-12-16T18:19:56+08:00",
         "note": "Yahoo Finance 已收盤日 K；日期為美東交易日。資料延遲可能存在。",
         "status": "",
         "market": "US"
       },
       {
         "label": "美國 10 年債殖利率",
-        "value": 4.88,
-        "change": -0.05,
+        "value": 4.86,
+        "change": -0.02,
         "unit": "%",
         "changeUnit": "百分點",
-        "asOf": "2026-12-11",
+        "asOf": "2026-12-14",
         "previousAsOf": null,
         "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10&cosd=2026-11-25&coed=2026-12-16",
-        "fetchedAt": "2026-12-16T01:04:42+08:00",
+        "fetchedAt": "2026-12-16T18:19:57+08:00",
         "note": "官方序列最新可得觀測；變動為百分點，發布可能落後",
         "status": "",
         "market": "MACRO"
@@ -87,7 +87,7 @@
         "asOf": "2026-12-14",
         "previousAsOf": null,
         "source": "https://markets.newyorkfed.org/api/rates/unsecured/effr/last/10.json",
-        "fetchedAt": "2026-12-16T01:04:42+08:00",
+        "fetchedAt": "2026-12-16T18:19:56+08:00",
         "note": "紐約 Fed EFFR，非 FOMC 目標區間；前值變動待更新",
         "status": "",
         "market": "MACRO"
@@ -97,14 +97,14 @@
       "items": [
         {
           "label": "黃金期貨",
-          "value": 3689.60009765625,
-          "change": -1.445,
+          "value": 3738.10009765625,
+          "change": 1.315,
           "unit": "美元／金衡盎司",
           "changeUnit": "%",
-          "asOf": "2026-12-14",
-          "previousAsOf": "2026-12-11",
+          "asOf": "2026-12-15",
+          "previousAsOf": "2026-12-14",
           "source": "https://query1.finance.yahoo.com/v8/finance/chart/GC%3DF?interval=1d&range=3mo",
-          "fetchedAt": "2026-12-16T01:04:41+08:00",
+          "fetchedAt": "2026-12-16T18:19:56+08:00",
           "note": "Yahoo Finance GC=F 日 K；保守排除交易所當日資料。連續報價可能換月，單次漲跌不是可實現持有報酬。",
           "status": "available",
           "market": "MACRO"
@@ -118,7 +118,7 @@
           "asOf": "2026-12-08",
           "previousAsOf": "2026-12-07",
           "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILWTICO&cosd=2026-06-19&coed=2026-12-16",
-          "fetchedAt": "2026-12-16T01:04:41+08:00",
+          "fetchedAt": "2026-12-16T18:19:56+08:00",
           "note": "FRED 最新可取得的歷史觀測；發布可能落後，非即時報價。變動比較相鄰有效觀測，未必是前一個曆日。",
           "status": "available",
           "market": "MACRO"
@@ -132,7 +132,7 @@
           "asOf": "2026-12-11",
           "previousAsOf": "2026-12-10",
           "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXJPUS&cosd=2026-06-19&coed=2026-12-16",
-          "fetchedAt": "2026-12-16T01:04:41+08:00",
+          "fetchedAt": "2026-12-16T18:19:56+08:00",
           "note": "FRED 最新可取得的歷史觀測；發布可能落後，非即時報價。變動比較相鄰有效觀測，未必是前一個曆日。",
           "status": "available",
           "market": "MACRO"
@@ -146,21 +146,21 @@
           "asOf": "2026-12-14",
           "previousAsOf": "2026-12-11",
           "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS&cosd=2026-06-19&coed=2026-12-16",
-          "fetchedAt": "2026-12-16T01:04:41+08:00",
+          "fetchedAt": "2026-12-16T18:19:56+08:00",
           "note": "FRED 最新可取得的歷史觀測；發布可能落後，非即時報價。變動比較相鄰有效觀測，未必是前一個曆日。",
           "status": "available",
           "market": "MACRO"
         },
         {
           "label": "美國 10 年實質殖利率",
-          "value": 2.79,
+          "value": 2.78,
           "change": -1,
           "unit": "%",
           "changeUnit": "基點",
-          "asOf": "2026-12-11",
-          "previousAsOf": "2026-12-10",
+          "asOf": "2026-12-14",
+          "previousAsOf": "2026-12-11",
           "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFII10&cosd=2026-06-19&coed=2026-12-16",
-          "fetchedAt": "2026-12-16T01:04:41+08:00",
+          "fetchedAt": "2026-12-16T18:19:56+08:00",
           "note": "FRED 最新可取得的歷史觀測；發布可能落後，非即時報價。變動比較相鄰有效觀測，未必是前一個曆日。",
           "status": "available",
           "market": "MACRO"
@@ -174,7 +174,7 @@
           "asOf": "2026-12-04",
           "previousAsOf": "2026-11-27",
           "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=NFCI&cosd=2026-06-19&coed=2026-12-16",
-          "fetchedAt": "2026-12-16T01:04:41+08:00",
+          "fetchedAt": "2026-12-16T18:19:56+08:00",
           "note": "每週資料，變動比較上期週值。FRED 最新可取得的歷史觀測；發布可能落後，非即時報價。變動比較相鄰有效觀測，未必是前一個曆日。",
           "status": "available",
           "market": "MACRO"
@@ -188,7 +188,7 @@
           "asOf": "2026-12-11",
           "previousAsOf": "2026-12-10",
           "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DTWEXBGS&cosd=2026-06-19&coed=2026-12-16",
-          "fetchedAt": "2026-12-16T01:04:41+08:00",
+          "fetchedAt": "2026-12-16T18:19:56+08:00",
           "note": "FRED 最新可取得的歷史觀測；發布可能落後，非即時報價。變動比較相鄰有效觀測，未必是前一個曆日。",
           "status": "available",
           "market": "MACRO"
